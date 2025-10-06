@@ -1,0 +1,27 @@
+body{
+    padding-top: 200px;
+}
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: rgb(217, 226, 229);
+    width: 100%;
+    padding: 10px;
+    box-shadow: 0 6px 10px rgba(203, 198, 198, 0.1)
+}
+body{
+    background-color: aquamarine;
+}
+body{
+    padding-top: 200px;
+}
+nav{  
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: azure;
+    width: 100%;
+    padding: 10px;
+    box-shadow: 0 6px 10px rgba(225, 220, 220, 0.1)
+}
